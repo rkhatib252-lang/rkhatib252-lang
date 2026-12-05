@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Rehan Khatib 👋</h1>
+<p align="center"><img src="assets/profile-banner.svg" alt="Rehan Khatib — Full-Stack Developer, AI Enthusiast and Co-founder" width="960"></p>
 <p align="center"><strong>Full-Stack Developer | AI Enthusiast | Co-founder, Small to Online</strong></p>
 <p align="center">BCA Final Year · CSIBER, Kolhapur · India</p>
 <p align="center">
@@ -28,6 +28,9 @@ I'm a final-year BCA student building practical software across web, mobile and 
 
 ## Languages and technologies
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+
 | Area | Stack |
 | --- | --- |
 | Languages | Python, Java, JavaScript, PHP, C, C++, SQL |
@@ -49,6 +52,14 @@ I'm a final-year BCA student building practical software across web, mobile and 
 ## Other projects
 
 Gym Website · Karveer Tea Website · Nescafe Landing Page · PHP e-commerce project
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/rkhatib252-lang"><img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=rkhatib252-lang&amp;theme=github-dark-blue&amp;hide_border=true" width="480"></a>
+</p>
+
+<p align="center"><a href="https://github.com/rkhatib252-lang?tab=repositories">Explore my repositories</a> · <a href="https://github.com/rkhatib252-lang?tab=overview">View contribution history</a></p>
 
 ## Connect with me
 
